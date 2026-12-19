@@ -12,13 +12,12 @@
 - 具有公网ip的服务器
 - 安装 docker
 - 安装 docker-compose
-- 防火墙开放TCP端口 3000/3180 和UDP端口 9993
+- 防火墙开放TCP端口 3000/3180 和UDP端口 9993 #3180为planet文件在线下载入口，如不对外提供。可防火墙禁用此端口。
 
 # 用法
 
 ```
 git clone https://github.com/DaDiaoo/ztncui
-
 
 cd ztncui
 请修改docker-compose.yml内的IP地址为你自己的
