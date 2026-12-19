@@ -22,6 +22,7 @@ services:
       MYADDR: "1.1.1.1" #改成自己的服务器公网IP
       AUTOGEN_PLANET: "1"
       PLANET_RETR_PUBLIC: "1"
+      ZTNCUI_PASSWD: "ztncui666"
     volumes:
        # 按实际路径挂载卷， 冒号前面是宿主机的， 支持相对路径
       - /www/wwwroot/Docker/ztncui/data/ztncui:/opt/key-networks/ztncui/etc
