@@ -1,10 +1,6 @@
-# ztncui
+# ztncui  2026年12月20日
 
-# 2026年12月20日
-
-# 一分钟自建zerotier-planet
-
-私有部署zeroteir-planet服务
+### 一分钟部署自己的私有zerotier-planet服务
 
 
 # 必要条件
@@ -34,9 +30,20 @@ docker-compose up -d
 - 密码:ztncui666
 
 
-
-
 ### 私有 zerotier-planet 的优势:
 - 解除官方 25 的设备连接数限制
 - 提升手机客户端连接的稳定性
+
+# 搭建完了后这看客户端的使用方法[传送](https://github.com/DaDiaoo/ztncui/blob/main/%E5%AE%A2%E6%88%B7%E7%AB%AF%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95.md)
+
+-
+-
+-
+-
+-
+-
+-
+-
+-
+
 
