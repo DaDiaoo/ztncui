@@ -1,4 +1,4 @@
-# ztncui  2026年12月20日
+# ztncui中文版，一个自部署ZeroTier控制器------2026年12月20日
 
 ### 一分钟部署自己的私有zerotier-planet服务
 
